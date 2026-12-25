@@ -1,16 +1,23 @@
-## Hi there 👋
+# Good evening, I'm SummitMalone 🎨
 
-<!--
-**SummitMalone/SummitMalone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer who loves surfing and sketching
 
-Here are some ideas to get you started:
+> Good morning, I'm a full-stack engineer. Diving into Java. Building things with Go. Into martial arts. Serbian & Finnish speaker. 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys bouldering and climbing. Will happily debate editor themes.
+
+**What are you interested in?**
+Mostly CSS and CLI design.
+
+**Any fun fact?**
+I name my servers after Greek gods.
+
+**What do you work with?**
+Python & pandas, C & Linux, TypeScript, Rust & Linux, Scala, Go & Docker, Swift & iOS.
+
+_Always happy to talk shop._
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
